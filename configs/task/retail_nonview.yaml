@@ -1,0 +1,11 @@
+name: retail_nonview
+target_domain: retail
+positive_actions: [click, added_to_cart, order]
+train_user_limits:
+  smoke: 200
+  small: 20000
+  full: .inf
+eval_user_limits:
+  smoke: 100
+  small: .inf
+  full: .inf

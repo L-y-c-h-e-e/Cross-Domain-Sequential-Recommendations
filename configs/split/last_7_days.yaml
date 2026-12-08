@@ -1,0 +1,7 @@
+train:
+  start: {day: 1082, hour: 0}
+  end: {day: 1294, hour: 0}
+
+val_days: 7
+test_days: 7
+gap_hours: 12

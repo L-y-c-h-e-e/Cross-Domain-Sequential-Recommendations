@@ -1,0 +1,11 @@
+name: marketplace_nonview
+target_domain: marketplace
+positive_actions: [click, clickout, like]
+train_user_limits:
+  smoke: 500
+  small: 50000
+  full: .inf
+eval_user_limits:
+  smoke: 100
+  small: .inf
+  full: .inf

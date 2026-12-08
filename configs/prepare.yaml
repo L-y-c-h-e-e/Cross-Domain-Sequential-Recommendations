@@ -1,0 +1,14 @@
+defaults:
+  - dataset: tecd_small
+  - split: last_7_days
+  - task: marketplace_nonview
+  - _self_
+
+stage: build_full
+sample: smoke
+output_root: data/processed
+tasks: [marketplace_nonview, retail_nonview, offers_nonview]
+force: false
+validate:
+  events: true
+  tasks: [marketplace_nonview, retail_nonview, offers_nonview]
